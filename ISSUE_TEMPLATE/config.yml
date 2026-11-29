@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/Schyr/schyr/discussions
+    about: Ask questions in Discussions (Q&A).
+  - name: Propose a project name
+    url: https://github.com/Schyr/schyr/discussions/new?category=naming
+    about: Suggest a completely new name for Schyr.
+  - name: Security report
+    url: https://github.com/Schyr/schyr/security/advisories/new
+    about: Report a vulnerability privately.
